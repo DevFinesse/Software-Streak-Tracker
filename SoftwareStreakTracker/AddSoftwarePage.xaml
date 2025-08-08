@@ -1,0 +1,110 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage x:Class="SoftwareStreakTracker.AddSoftwarePage"
+             xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             Title="Add Software to Track">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="20" Padding="30">
+
+            <Label Text="Add Software to Track"
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+
+            <Frame BackgroundColor="#F9FAFB"
+                   BorderColor="#E5E7EB"
+                   CornerRadius="8"
+                   Padding="20">
+
+                <VerticalStackLayout Spacing="15">
+
+                    <Label Text="Select Software from Installed Programs"
+                           FontSize="16"
+                           FontAttributes="Bold" />
+
+                    <CollectionView x:Name="InstalledSoftwareList"
+                                   HeightRequest="200"
+                                   SelectionMode="Multiple"
+                                   SelectedItems="{Binding SelectedSoftware}">
+                        <CollectionView.ItemTemplate>
+                            <DataTemplate>
+                                <Grid Padding="10">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="Auto" />
+                                        <ColumnDefinition Width="*" />
+                                    </Grid.ColumnDefinitions>
+
+                                    <CheckBox Grid.Column="0"
+                                            IsChecked="{Binding IsSelected}"
+                                            VerticalOptions="Center" />
+
+                                    <VerticalStackLayout Grid.Column="1" Spacing="2">
+                                        <Label Text="{Binding Name}"
+                                               FontSize="14"
+                                               FontAttributes="Bold" />
+                                        <Label Text="{Binding ProcessName}"
+                                               FontSize="12"
+                                               TextColor="Gray" />
+                                    </VerticalStackLayout>
+                                </Grid>
+                            </DataTemplate>
+                        </CollectionView.ItemTemplate>
+                    </CollectionView>
+
+                    <Entry x:Name="CustomSoftwareEntry"
+                           Placeholder="Or enter custom software name..."
+                           FontSize="14" />
+
+                </VerticalStackLayout>
+            </Frame>
+
+            <VerticalStackLayout Spacing="10">
+                <Label Text="Daily Time Goal"
+                       FontSize="16"
+                       FontAttributes="Bold" />
+
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+
+                    <Entry Grid.Column="0"
+                           x:Name="HoursEntry"
+                           Placeholder="0"
+                           Keyboard="Numeric"
+                           HorizontalOptions="Fill" />
+
+                    <Label Grid.Column="1"
+                           Text="hours"
+                           VerticalOptions="Center"
+                           Margin="10,0" />
+
+                    <Entry Grid.Column="2"
+                           x:Name="MinutesEntry"
+                           Placeholder="30"
+                           Keyboard="Numeric"
+                           HorizontalOptions="Fill" />
+
+                    <Label Grid.Column="3"
+                           Text="minutes"
+                           VerticalOptions="Center"
+                           Margin="10,0" />
+                </Grid>
+            </VerticalStackLayout>
+
+            <Button Text="Add Software"
+                    BackgroundColor="#059669"
+                    TextColor="White"
+                    CornerRadius="8"
+                    HeightRequest="50"
+                    FontSize="16"
+                    Clicked="OnAddSoftwareClicked" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

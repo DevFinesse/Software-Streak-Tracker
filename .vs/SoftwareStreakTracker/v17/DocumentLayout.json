@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\BABATUNDE\\source\\repos\\SoftwareStreakTracker\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7A051C69-57EB-4EA1-8A22-2923A10766BD}|SoftwareStreakTracker\\SoftwareStreakTracker.csproj|c:\\users\\babatunde\\source\\repos\\softwarestreaktracker\\softwarestreaktracker\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A051C69-57EB-4EA1-8A22-2923A10766BD}|SoftwareStreakTracker\\SoftwareStreakTracker.csproj|solutionrelative:softwarestreaktracker\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A051C69-57EB-4EA1-8A22-2923A10766BD}|SoftwareStreakTracker\\SoftwareStreakTracker.csproj|c:\\users\\babatunde\\source\\repos\\softwarestreaktracker\\softwarestreaktracker\\services\\sofwaremonitoringservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A051C69-57EB-4EA1-8A22-2923A10766BD}|SoftwareStreakTracker\\SoftwareStreakTracker.csproj|solutionrelative:softwarestreaktracker\\services\\sofwaremonitoringservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A051C69-57EB-4EA1-8A22-2923A10766BD}|SoftwareStreakTracker\\SoftwareStreakTracker.csproj|c:\\users\\babatunde\\source\\repos\\softwarestreaktracker\\softwarestreaktracker\\services\\dataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A051C69-57EB-4EA1-8A22-2923A10766BD}|SoftwareStreakTracker\\SoftwareStreakTracker.csproj|solutionrelative:softwarestreaktracker\\services\\dataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A051C69-57EB-4EA1-8A22-2923A10766BD}|SoftwareStreakTracker\\SoftwareStreakTracker.csproj|c:\\users\\babatunde\\source\\repos\\softwarestreaktracker\\softwarestreaktracker\\viewmodels\\trackedsoftwareviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A051C69-57EB-4EA1-8A22-2923A10766BD}|SoftwareStreakTracker\\SoftwareStreakTracker.csproj|solutionrelative:softwarestreaktracker\\viewmodels\\trackedsoftwareviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A051C69-57EB-4EA1-8A22-2923A10766BD}|SoftwareStreakTracker\\SoftwareStreakTracker.csproj|c:\\users\\babatunde\\source\\repos\\softwarestreaktracker\\softwarestreaktracker\\models\\trackedsoftware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A051C69-57EB-4EA1-8A22-2923A10766BD}|SoftwareStreakTracker\\SoftwareStreakTracker.csproj|solutionrelative:softwarestreaktracker\\models\\trackedsoftware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A051C69-57EB-4EA1-8A22-2923A10766BD}|SoftwareStreakTracker\\SoftwareStreakTracker.csproj|c:\\users\\babatunde\\source\\repos\\softwarestreaktracker\\softwarestreaktracker\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7A051C69-57EB-4EA1-8A22-2923A10766BD}|SoftwareStreakTracker\\SoftwareStreakTracker.csproj|solutionrelative:softwarestreaktracker\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\BABATUNDE\\source\\repos\\SoftwareStreakTracker\\SoftwareStreakTracker\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "SoftwareStreakTracker\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\BABATUNDE\\source\\repos\\SoftwareStreakTracker\\SoftwareStreakTracker\\MainPage.xaml.cs",
+              "RelativeToolTip": "SoftwareStreakTracker\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T06:19:37.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DataService.cs",
+              "DocumentMoniker": "C:\\Users\\BABATUNDE\\source\\repos\\SoftwareStreakTracker\\SoftwareStreakTracker\\Services\\DataService.cs",
+              "RelativeDocumentMoniker": "SoftwareStreakTracker\\Services\\DataService.cs",
+              "ToolTip": "C:\\Users\\BABATUNDE\\source\\repos\\SoftwareStreakTracker\\SoftwareStreakTracker\\Services\\DataService.cs",
+              "RelativeToolTip": "SoftwareStreakTracker\\Services\\DataService.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAmwKIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T06:24:03.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SofwareMonitoringService.cs",
+              "DocumentMoniker": "C:\\Users\\BABATUNDE\\source\\repos\\SoftwareStreakTracker\\SoftwareStreakTracker\\Services\\SofwareMonitoringService.cs",
+              "RelativeDocumentMoniker": "SoftwareStreakTracker\\Services\\SofwareMonitoringService.cs",
+              "ToolTip": "C:\\Users\\BABATUNDE\\source\\repos\\SoftwareStreakTracker\\SoftwareStreakTracker\\Services\\SofwareMonitoringService.cs",
+              "RelativeToolTip": "SoftwareStreakTracker\\Services\\SofwareMonitoringService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T06:23:24.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TrackedSoftwareViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\BABATUNDE\\source\\repos\\SoftwareStreakTracker\\SoftwareStreakTracker\\ViewModels\\TrackedSoftwareViewModel.cs",
+              "RelativeDocumentMoniker": "SoftwareStreakTracker\\ViewModels\\TrackedSoftwareViewModel.cs",
+              "ToolTip": "C:\\Users\\BABATUNDE\\source\\repos\\SoftwareStreakTracker\\SoftwareStreakTracker\\ViewModels\\TrackedSoftwareViewModel.cs",
+              "RelativeToolTip": "SoftwareStreakTracker\\ViewModels\\TrackedSoftwareViewModel.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAcwDUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T06:22:06.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TrackedSoftware.cs",
+              "DocumentMoniker": "C:\\Users\\BABATUNDE\\source\\repos\\SoftwareStreakTracker\\SoftwareStreakTracker\\Models\\TrackedSoftware.cs",
+              "RelativeDocumentMoniker": "SoftwareStreakTracker\\Models\\TrackedSoftware.cs",
+              "ToolTip": "C:\\Users\\BABATUNDE\\source\\repos\\SoftwareStreakTracker\\SoftwareStreakTracker\\Models\\TrackedSoftware.cs",
+              "RelativeToolTip": "SoftwareStreakTracker\\Models\\TrackedSoftware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T06:20:42.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\BABATUNDE\\source\\repos\\SoftwareStreakTracker\\SoftwareStreakTracker\\MainPage.xaml",
+              "RelativeDocumentMoniker": "SoftwareStreakTracker\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\BABATUNDE\\source\\repos\\SoftwareStreakTracker\\SoftwareStreakTracker\\MainPage.xaml",
+              "RelativeToolTip": "SoftwareStreakTracker\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-08T06:18:31.071Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

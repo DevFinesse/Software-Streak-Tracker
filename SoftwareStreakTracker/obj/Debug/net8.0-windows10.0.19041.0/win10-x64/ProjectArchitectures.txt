@@ -1,0 +1,1 @@
+C:\Users\BABATUNDE\source\repos\SoftwareStreakTracker\SoftwareStreakTracker\SoftwareStreakTracker.csproj;x64

@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage x:Class="SoftwareStreakTracker.MainPage"
+             xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:SoftwareStreakTracker"
+             Title="Software Streak Tracker">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="20" Padding="30,0">
+            <!-- Header -->
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+
+                <Label Grid.Column="0"
+                       Text="Software Streak Tracker"
+                       FontSize="28"
+                       FontAttributes="Bold"
+                       VerticalOptions="Center" />
+
+                <Button Grid.Column="1"
+                        x:Name="AddSoftwareButton"
+                        Text="+ Add Software"
+                        BackgroundColor="#007ACC"
+                        TextColor="White"
+                        CornerRadius="8"
+                        Clicked="OnAddSoftwareClicked" />
+            </Grid>
+
+            <!-- Today's Progress Summary -->
+            <Frame BackgroundColor="#F0F9FF" 
+                   BorderColor="#3B82F6" 
+                   CornerRadius="12"
+                   Padding="20">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Today's Progress"
+                           FontSize="18"
+                           FontAttributes="Bold"
+                           TextColor="#1E40AF" />
+
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+
+                        <VerticalStackLayout Grid.Column="0">
+                            <Label Text="{Binding TotalTime}"
+                                   FontSize="24"
+                                   FontAttributes="Bold"
+                                   HorizontalOptions="Center" />
+                            <Label Text="Total Time"
+                                   FontSize="12"
+                                   HorizontalOptions="Center"
+                                   TextColor="Gray" />
+                        </VerticalStackLayout>
+
+                        <VerticalStackLayout Grid.Column="1">
+                            <Label Text="{Binding CompletedGoals}"
+                                   FontSize="24"
+                                   FontAttributes="Bold"
+                                   HorizontalOptions="Center" />
+                            <Label Text="Goals Met"
+                                   FontSize="12"
+                                   HorizontalOptions="Center"
+                                   TextColor="Gray" />
+                        </VerticalStackLayout>
+
+                        <VerticalStackLayout Grid.Column="2">
+                            <Label Text="{Binding ActiveStreaks}"
+                                   FontSize="24"
+                                   FontAttributes="Bold"
+                                   HorizontalOptions="Center" />
+                            <Label Text="Active Streaks"
+                                   FontSize="12"
+                                   HorizontalOptions="Center"
+                                   TextColor="Gray" />
+                        </VerticalStackLayout>
+                    </Grid>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Software List -->
+            <Label Text="Tracked Software"
+                   FontSize="20"
+                   FontAttributes="Bold" />
+
+            <CollectionView x:Name="SoftwareCollectionView"
+                           ItemsSource="{Binding TrackedSoftware}">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Grid Padding="0,5">
+                            <Frame BackgroundColor="White"
+                                   BorderColor="#E5E7EB"
+                                   CornerRadius="8"
+                                   Padding="15"
+                                   HasShadow="True">
+                                <Grid>
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                    </Grid.RowDefinitions>
+
+                                    <!-- Software Name, Streak, and Buttons -->
+                                    <Grid Grid.Row="0">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*" />
+                                            <ColumnDefinition Width="Auto" />
+                                            <ColumnDefinition Width="Auto" />
+                                            <ColumnDefinition Width="Auto" />
+                                        </Grid.ColumnDefinitions>
+
+                                        <Label Grid.Column="0"
+                                               Text="{Binding Name}"
+                                               FontSize="16"
+                                               FontAttributes="Bold"
+                                               VerticalOptions="Center" />
+
+                                        <Frame Grid.Column="1"
+                                               BackgroundColor="{Binding StreakColor}"
+                                               CornerRadius="12"
+                                               Padding="8,4"
+                                               HasShadow="False"
+                                               Margin="0,0,10,0">
+                                            <Label Text="{Binding StreakText}"
+                                                   TextColor="White"
+                                                   FontSize="12"
+                                                   FontAttributes="Bold" />
+                                        </Frame>
+
+                                        <Button Grid.Column="2"
+                                                Text="Share"
+                                                FontSize="12"
+                                                BackgroundColor="#10B981"
+                                                TextColor="White"
+                                                CornerRadius="6"
+                                                Padding="8,4"
+                                                Margin="0,0,8,0"
+                                                Command="{Binding ShareCommand}" />
+
+                                        <Button Grid.Column="3"
+                                                Text="Delete"
+                                                FontSize="12"
+                                                BackgroundColor="#DC2626"
+                                                TextColor="White"
+                                                CornerRadius="6"
+                                                Padding="8,4"
+                                                Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.RemoveSoftwareCommand}"
+                                                CommandParameter="{Binding .}" />
+                                    </Grid>
+
+                                    <!-- Progress Bar -->
+                                    <ProgressBar Grid.Row="1"
+                                               Progress="{Binding ProgressPercentage}"
+                                               ProgressColor="#3B82F6"
+                                               BackgroundColor="#E5E7EB"
+                                               HeightRequest="8"
+                                               Margin="0,10" />
+
+                                    <!-- Time Info -->
+                                    <Grid Grid.Row="2">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*" />
+                                            <ColumnDefinition Width="*" />
+                                        </Grid.ColumnDefinitions>
+
+                                        <Label Grid.Column="0"
+                                               Text="{Binding TimeSpentText}"
+                                               FontSize="12"
+                                               TextColor="Gray" />
+
+                                        <Label Grid.Column="1"
+                                               Text="{Binding GoalText}"
+                                               FontSize="12"
+                                               TextColor="Gray"
+                                               HorizontalOptions="End" />
+                                    </Grid>
+                                </Grid>
+                            </Frame>
+                        </Grid>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
